@@ -1,5 +1,5 @@
 {
-  "lang_index": 7,
+  "lang_index": 0,
   "topic_pointer": {
     "es": 80,
     "en": 80,
@@ -8,6 +8,6 @@
     "nl": 80,
     "it": 80,
     "pt": 80,
-    "lb": 79
+    "lb": 80
   }
 }
